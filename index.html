@@ -3,12 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
     <title>ViceWave | Diseño web</title>
+     <meta name="description" content="ViceWave Studio: diseño de marcas, experiencias web y sistemas de reservas digitales para restaurantes, hoteles, clubes de playa y festivales.">
 
     <!-- Google font    -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
 
     <!-- Tailwind -  CSS -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -16,14 +18,14 @@
     
 
 </head>
-<body>
+<body class="bg-[var(--bg)] text-[var(--text)] text-base font-[var(--fuente-texto)]">
     <header>
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
             <a href="./index.html" class="flex shrink-0 items-center h-20 w-auto">
-                <img src="./assests/Logo.svg" alt="Logo ViceWave">
+                <img src="./assets/Logo.svg" alt="Logo ViceWave">
             </a>
             <nav class="hidden md:block">
-                <ul class="flex gap-12 items-center text-base font-medium text-gray">
+                <ul class="flex gap-12 items-center text-base font-medium">
                     <li><a href="./index.html" aria-current="page" class="hover:transition-colors">Inicio</a></li>
                     <li><a href="./pages/servicios.html" class="hover:transition-colors">Servicios</a></li>
                     <li><a href="./pages/contacto.html" class="hover:transition-colors">Contacto</a></li>
@@ -36,7 +38,7 @@
                 </summary>
 
                 <nav class="absolute right-0 mt-2 w-48 border rounded-xl p-2 flex flex-col gap-1" aria-label="Navegación móvil">
-                    <ul class="flex flex-col gap-1 items-stretch text-base font-medium text-gray">
+                    <ul class="flex flex-col gap-1 items-stretch text-base font-medium">
                         <li><a href="./index.html" aria-current="page" class=" min-h-[44px] px-1 flex items-center hover:transition-colors">Inicio</a></li>
                         <li><a href="./pages/servicios.html" class="min-h-[44px] px-1 flex items-center hover:transition-colors">Servicios</a></li>
                         <li><a href="./pages/contacto.html" class="min-h-[44px] px-1 flex items-center hover:transition-colors">Contacto</a></li>
@@ -46,10 +48,134 @@
         </div>
     </header>
     <main>
+        <section id="hero">
+            <div>
+                <h1>Experiencias digitales <span>con alma de costa</span></h1>
+                <p>Diseñamos marcas, sitios web y recorridos de reserva para restaurantes, clubes de playa, hoteles y eventos</p>
+                <a href="./pages/contacto.html#formulario">Hablemos de tu proyecto</a>
+                <a href="#proyectos">Ver proyectos</a>
+            </div>
+            <div>
+                <img src="./assets/Hero.jpeg" alt="Hero">
+            </div>
+            
+
+        </section>
+        <section id="servicios">
+            <div>
+                <h2>Qué Hacemos</h2>
+                <a href="./pages/servicios.html">Ver los servicios</a>
+            </div>
+            <div>
+                <article>
+                    <h3>Branding e identidad </h3>
+                    <p>Identidad visual y tono para que tu marca se reconozca en la calle y en pantalla.</p>
+                </article>
+                <article>
+                    <h3>Experiencias web</h3>
+                    <p>Sitios para consultar una carta, conocer un hotel o elegir qué hacer el fin de semana.</p>
+                </article>
+                <article>
+                    <h3>Sistemas de reservas</h3>
+                    <p>Flujos para encontrar fechas, elegir cupos y pedir una mesa o una habitación</p>
+                </article>
+                <article>
+                    <h3>Campañas y crecimiento</h3>
+                    <p>Piezas de lanzamiento para presentar una temporada, un evento o una apertura</p>
+                </article>
+            </div>
+        </section>
+        <section>
+            <h2>De la calle a la pantalla</h2>
+            <p>Tomamos el ritmo, los colores y la forma de atender de cada lugar y los llevamos a su identidad, su web y sus reservas</p>
+            <p>Una carta en el celular, una página para elegir habitación o una entrada para un festival son parte de la misma visita. Diseñamos esas piezas para que la gente sepa qué hacer en cada paso</p>
+            <div>
+                <h3>Métricas de demostración</h3>
+                <div>
+                    <div>
+                        <p>12</p>
+                        <p>proyectos de concepto</p>
+                    </div>
+                    <div>
+                        <p>8</p>
+                        <p>marcas en el portafolio</p>
+                    </div>
+                    <div>
+                        <p>72%</p>
+                        <p>de consultas desde móvil</p>
+                    </div>
+                    <div>
+                        <p>2</p>
+                        <p>pasos menos para reservar</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="proyectos">
+            <h2>Tres proyectos de costa</h2>
+            <div>
+                <article>
+                    <img src="./assets/OceanClub.jpeg" alt="Proyecto Ocean Club">
+                    <div>
+                        <h3>Ocean Club</h3>
+                        <p>Identidad, web y reservas para un club de playa.</p>
+                    </div>
+                </article>
+                 <article>
+                    <img src="./assets/BahiaBistro.jpeg" alt="Proyecto Bahia Bistro">
+                    <div>
+                        <h3>Bahía Bistro</h3>
+                        <p>Identidad y carta digital para un restaurante frente al mar.</p>
+                    </div>
+                </article>
+                 <article>
+                    <img src="./assets/CoastFest.jpeg" alt="Proyecto Coast Fest">
+                    <div>
+                        <h3>Coast Fest</h3>
+                        <p>Campaña, cartelera y entradas para un festival.</p>
+                    </div>
+                </article>
+            </div>
+            <h3>Testimonios de ejemplo</h3>
+            <p>Personas y citas ficticias</p>
+            <div>
+                <figure>
+                    <blockquote>
+                        <p>"Ahora el equipo comparte el enlace de la carta y deja de mandar un PDF cada vez que cambia un plato"</p>
+                    </blockquote>
+                    <figcaption>
+                        <strong>Julián</strong>, Bahía Bistro
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <blockquote>
+                        <p>"Quien llega desde el celular puede ver el horario y pedir una mesa en la misma pantalla."</p>
+                    </blockquote>
+                    <figcaption>
+                        <strong>Marina</strong>, Ocean Club
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+        <section>
+            <h2>¿Listo para llevar tu negocio al siguiente nivel?</h2>
+            <a href="./pages/contacto.html">Ir a contacto</a>
+        </section>
 
     </main>
     <footer>
-        
+        <div>
+            <img src="./assets/Logo.svg" alt="Logo ViceWave">
+            <p>Estudio ficticio</p>
+        </div>
+        <div>
+            <ul>
+                <li><a href="./index.html" aria-current="page" class=" min-h-[44px] px-1 flex items-center hover:transition-colors">Inicio</a></li>
+                <li><a href="./pages/servicios.html" class="min-h-[44px] px-1 flex items-center hover:transition-colors">Servicios</a></li>
+                <li><a href="./pages/contacto.html" class="min-h-[44px] px-1 flex items-center hover:transition-colors">Contacto</a></li>
+            </ul>
+        </div>
     </footer>
     
 </body>

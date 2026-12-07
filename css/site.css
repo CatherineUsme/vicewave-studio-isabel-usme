@@ -1,0 +1,95 @@
+:root {
+    --bg: #FBF3EC;
+    --surface: #FFFAF6 ;
+    --tint:#F2E6E9;
+    --text: #27192C;
+    --muted:#604D61;
+    --line:#DECBD4;
+    --control: #9B7C94;
+    --accent:#922055;
+    --mint:#165E59;
+    --action-bg:#922055;
+    --action-text:#FFF9F5;
+    --focus:#6D1769;
+    --invalid:#A32044;
+
+    --title: "Barlow Condensed", sans-serif;
+    --subtitle: "Georgia", serif;
+    --body: system-ui;
+
+
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #150F20;
+        --surface: #21172C ;
+        --tint:#1C1427;
+        --text: #FFF2EA;
+        --muted:#D5C4D5;
+        --line:#45334D;
+        --control: #917C97;
+        --accent:#FFABD0;
+        --mint:#8AECE3;
+        --action-bg:#FFABD0;
+        --action-text:#311629;
+        --focus:#8AECE3;
+        --invalid:#FF9BA7;
+    }
+}
+
+/* 1. Estilos base del documento (reemplaza tener que poner clases de color en <body>) */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+}
+
+/* 2. Tipografía de títulos y fragmento destacado */
+h1, h2, h3 {
+  font-family: var(--title);
+}
+
+.titulo-destacado {
+  font-family: var(--subtitle);
+  font-style: italic;
+  color: var(--accent);
+}
+
+/* 3. Clases de componentes que describen su función */
+.superficie {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.fondo-alterno {
+  background-color: var(--tint);
+}
+
+.btn-principal {
+  background-color: var(--action-bg);
+  color: var(--action-text);
+}
+
+.btn-secundario {
+  border: 1px solid var(--control);
+  color: var(--text);
+}
+
+/* Quitar la flecha nativa del menú desplegable <summary> en Safari/Chrome */
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* 4. Estados obligatorios de accesibilidad (foco e inválido) */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+  border-color: var(--invalid);
+}
