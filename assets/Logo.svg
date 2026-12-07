@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 48" width="190" height="48" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">ViceWave Studio</title>
+  
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="#21172C" stroke="#45334D" stroke-width="1.5" />
+  
+  <line x1="25" y1="14" x2="34" y2="14" stroke="#8AECE3" stroke-width="2.5" stroke-linecap="round" />
+  
+  <path d="M10 18 L16 32 L22 21 L28 32 L34 18" fill="none" stroke="#FFABD0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  
+  
+  <text x="52" y="25" font-family="&#39;Barlow Condensed&#39;, system-ui, sans-serif" font-weight="800" font-size="21" letter-spacing="0.5" fill="currentColor">ViceWave</text>
+  <text x="53" y="38" font-family="system-ui, sans-serif" font-weight="600" font-size="9.5" letter-spacing="2.8" fill="currentColor" opacity="0.75">STUDIO</text>
+</svg>
