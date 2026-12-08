@@ -63,6 +63,12 @@ h1, h2, h3 {
   border: 1px solid var(--line);
 }
 
+.portada-hero {
+  background:
+    radial-gradient(circle at 85% 20%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 55%),
+    linear-gradient(180deg, var(--tint) 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--line);
+}
 .fondo-alterno {
   background-color: var(--tint);
 }
@@ -87,10 +93,11 @@ h1, h2, h3 {
 
 .nav-link:hover,
 .nav-link[aria-current="page"] {
-  color: var(--text);
+  color: var(--accent);
 }
 
 .nav-link[aria-current="page"] {
+  
   font-weight: 700;
   text-decoration: underline;
   text-decoration-color: var(--accent);
