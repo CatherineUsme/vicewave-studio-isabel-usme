@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ViceWave | Contacto</title>
-    <meta name="description" content="ViceWave Studio: formulario de contacto.">
+    <meta name="description" content="ViceWave Studio: contacta al estudio enviando tus datos en el formulario.">
 
     <!-- Google font    -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -55,7 +55,110 @@
         </div>
     </header>
     <main>
-
+        <section class="portada-hero py-12 lg:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <div class="max-w-3xl">
+                    <p class="text-xs sm:text-sm font-bold tracking-widest uppercase mb-3 text-[var(--mint)]">CONTACTO</p>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-5">
+                        Hablemos de <span class="block titulo-destacado">tu proyecto</span>
+                    </h1>
+                    <p class="texto-secundario text-base sm:text-lg leading-relaxed">Cuéntanos qué quieres construir y te responderemos con una propuesta clara de tiempos y alcance.</p>
+                </div>
+            </div>
+        </section>
+        <section id="formulario" class="py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+                <div class="lg:col-span-4">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-2">Datos de contacto</h2>
+                    <p class="texto-secundario text-sm mb-8">Datos ficticios para el ejercicio.</p>
+                    <dl class="divide-y divide-[var(--line)] border-b border-[var(--line)]">
+                        <div class="py-4">
+                            <dt class="text-xs font-medium texto-secundario mb-1">Correo</dt>
+                            <dd class="font-bold text-base"><a href="mailto:hola@vicewavestudio.example" class="min-h-[44px] inline-flex items-center hover:underline">hola@vicewavestudio.example</a></dd>
+                        </div>
+                        <div class="py-4">
+                            <dt class="text-xs font-medium texto-secundario mb-1">Teléfono</dt>
+                            <dd class="font-bold text-base"><a href="tel:+13055550188" class="min-h-[44px] inline-flex items-center hover:underline">+1 (305) 555-0188</a></dd>
+                        </div>
+                        <div class="py-4">
+                            <dt class="text-xs font-medium texto-secundario mb-1">Ubicación</dt>
+                            <dd class="font-bold text-base">Ocean Drive, Miami</dd>
+                        </div>
+                        <div class="py-4">
+                            <dt class="text-xs font-medium texto-secundario mb-1">Horario</dt>
+                            <dd class="font-bold text-base">Lunes a viernes, 9:00 a. m. a 5:00 p. m.</dd>
+                        </div>
+                    </dl>
+                </div>
+                <div class="lg:col-span-8">
+                    <div class="superficie rounded-2xl p-6 sm:p-8 lg:p-10">
+                        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-2">Cuéntanos sobre tu proyecto</h2>
+                        <p class="texto-secundario text-sm sm:text-base mb-8">Usa datos de ejemplo. Todos los campos son obligatorios. El botón comprueba el formulario en tu navegador.</p>
+                        <form action="#" method="post" class="space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="nombre" class="block text-sm font-bold mb-2">Nombre</label>
+                                    <input type="text" id="nombre" name="nombre" required minlength="2" autocomplete="name" class="w-full rounded-xl px-4">
+                                </div>
+                                <div>
+                                    <label for="correo" class="block text-sm font-bold mb-2">Correo electrónico</label>
+                                    <input type="email" id="correo" name="correo" required autocomplete="email" aria-describedby="ayuda-correo" class="w-full rounded-xl px-4">
+                                    <p id="ayuda-correo" class="texto-secundario text-xs mt-1.5">Ejemplo válido: persona@example.com</p>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="negocio" class="block text-sm font-bold mb-2">Tipo de negocio</label>
+                                    <select id="negocio" name="negocio" required class="w-full rounded-xl px-4">
+                                        <option value="">Selecciona una opción</option>
+                                        <option value="restaurante">Restaurante o bistró</option>
+                                        <option value="club">Club de playa</option>
+                                        <option value="hotel">Hotel boutique</option>
+                                        <option value="festival">Festival o evento</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="servicio" class="block text-sm font-bold mb-2">Servicio de interés</label>
+                                    <select id="servicio" name="servicio" required class="w-full rounded-xl px-4">
+                                        <option value="">Selecciona una opción</option>
+                                        <option value="branding">Branding e identidad</option>
+                                        <option value="web">Experiencias web</option>
+                                        <option value="reservas">Sistemas de reservas</option>
+                                        <option value="campanas">Campañas y crecimiento</option>
+                                    </select>
+                                </div>
+                                
+                            </div>
+                            <div>
+                                <label for="mensaje" class="block text-sm font-bold mb-2">Mensaje</label>
+                                <textarea id="mensaje" name="mensaje" rows="4" required minlength="15" aria-describedby="ayuda-mensaje" class="w-full rounded-xl p-4"></textarea>
+                                <p id="ayuda-mensaje" class="texto-secundario text-xs mt-1.5">Indica qué quieres mejorar y cuándo te gustaría empezar.</p>
+                            </div>
+                            <button type="submit" class="btn-principal rounded-full px-7 py-3 font-semibold text-sm sm:text-base gap-2">Comprobar formulario <span aria-hidden="true">↗</span></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="fondo-alterno py-16 border-t border-[var(--line)]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-10">Preguntas frecuentes</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <article class="superficie rounded-2xl p-6 flex flex-col gap-2">
+                        <h3 class="text-xl font-bold">¿Con qué negocios trabajan?</h3>
+                        <p class="texto-secundario text-base leading-relaxed">Con restaurantes, clubes de playa, hoteles boutique y equipos que organizan eventos en la costa.</p>
+                    </article>
+                    <article class="superficie rounded-2xl p-6 flex flex-col gap-2">
+                        <h3 class="text-xl font-bold">¿Puedo contratar un solo servicio?</h3>
+                        <p class="texto-secundario text-base leading-relaxed">Sí. Podemos trabajar solo en tu identidad, tu web, el recorrido de reservas o una campaña.</p>
+                    </article>
+                    <article class="superficie rounded-2xl p-6 flex flex-col gap-2">
+                        <h3 class="text-xl font-bold">¿Cuánto tarda un proyecto?</h3>
+                        <p class="texto-secundario text-base leading-relaxed">El plazo depende de las piezas que necesites. Después de revisar el alcance, acordamos las fechas de cada etapa.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
     <footer class="superficie border-x-0 border-b-0 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
