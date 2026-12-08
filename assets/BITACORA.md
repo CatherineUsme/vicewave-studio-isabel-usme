@@ -71,3 +71,9 @@ Aquí voy anotando paso a paso lo que fui construyendo, los problemas que me enc
   - Commit `feat(contact): maqueta portada, formulario con validacion nativa y preguntas frecuentes en contacto.html` en `feature/contact`.
   - Pull Request #4 (`feature/contact` -> `develop`) y Pull Request final (`develop` -> `main`).
   - Pruebas de validación nativa pulsando *Comprobar formulario* con campos vacíos, formatos de correo incorrectos y envío válido en modo claro y oscuro a 320 px, 768 px y 1440 px.
+
+## [03:15 – 03:35] Etapa 6: Documentación (`README.md`, `PROMPTS.md`) y publicación en GitHub Pages
+- **Qué hice:** Redacté la documentación completa del proyecto en `README.md` y el registro del uso de IA en `PROMPTS.md`, verifiqué las rutas relativas y la responsividad de las tres páginas en modo claro y oscuro, integré `develop` en `main` mediante Pull Request y activé GitHub Pages.
+- **Qué problemas me encontré y cómo los resolví:**
+Un link de ver hablemos de tu proyecto roto.
+- **Evidencia:** Commit `docs: completa README, PROMPTS y cierre de bitacora`, Pull Request final (`develop` -> `main`) y sitio publicado en vivo[cite: 14, 16, 18].
