@@ -4,11 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ViceWave | Servicios</title>
+    <meta name="description" content="ViceWave Studio: Descripcion de los servicios del estudio">
 
     <!-- Google font    -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
 
     <!-- Tailwind -  CSS -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -16,14 +17,237 @@
     
 </head>
 <body>
-    <header>
+    <header class="superficie sticky top-0 z-50 border-x-0 border-t-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex shrink-0 items-center min-h-[44px]" aria-label="ViceWave Studio - Ir al inicio">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 48" width="190" height="48" class="h-10 w-auto" aria-hidden="true">
+                    <rect x="2" y="4" width="40" height="40" rx="10" fill="#21172C" stroke="#45334D" stroke-width="1.5"/>
+                    <line x1="25" y1="14" x2="34" y2="14" stroke="#8AECE3" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M10 18 L16 32 L22 21 L28 32 L34 18" fill="none" stroke="#FFABD0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="52" y="25" font-family="'Barlow Condensed', system-ui, sans-serif" font-weight="800" font-size="21" letter-spacing="0.5" fill="currentColor">ViceWave</text>
+                    <text x="53" y="38" font-family="system-ui, sans-serif" font-weight="600" font-size="9.5" letter-spacing="2.8" fill="currentColor" opacity="0.75">STUDIO</text>
+                </svg>
+            </a>
+            <!-- Navegación de escritorio -->
+            <nav class="hidden md:block" aria-label="Navegación principal">
+                <ul class="flex gap-8 lg:gap-12 items-center text-base font-medium">
+                    <li><a href="./index.html"  class="nav-link min-h-[44px] inline-flex items-center">Inicio</a></li>
+                    <li><a href="./servicios.html" aria-current="page" class="nav-link min-h-[44px] inline-flex items-center">Servicios</a></li>
+                    <li><a href="./contacto.html" class="nav-link min-h-[44px] inline-flex items-center">Contacto</a></li>
+                </ul>
+            </nav>
 
+            <!-- Menú móvil desplegable-->
+            <details class="relative md:hidden">
+                <summary class="btn-secundario list-none cursor-pointer px-4 rounded-xl gap-2 text-sm font-semibold">
+                    Menú
+                    <span aria-hidden="true">▾</span>
+                </summary>
+
+                <nav class="superficie absolute right-0 mt-2 w-52 rounded-2xl p-2 shadow-lg" aria-label="Navegación móvil">
+                    <ul class="flex flex-col gap-1 items-stretch text-base font-medium">
+                        <li><a href="./index.html"  class="nav-link min-h-[44px] px-3 rounded-lg flex items-center">Inicio</a></li>
+                        <li><a href="./servicios.html" aria-current="page" class="nav-link min-h-[44px] px-3 rounded-lg flex items-center">Servicios</a></li>
+                        <li><a href="./contacto.html" class="nav-link min-h-[44px] px-3 rounded-lg flex items-center">Contacto</a></li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
     </header>
     <main>
-
+        <section class="portada-hero py-12 lg:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <div class="max-w-3xl">
+                    <p class="text-xs sm:text-sm font-bold tracking-widest uppercase mb-3 text-[var(--mint)]">SERVICIOS</p>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-5">
+                        De la identidad <span class="block titulo-destacado">a la reserva</span>
+                    </h1>
+                    <p class="texto-secundario text-base sm:text-lg leading-relaxed">
+                        Cuatro formas de mejorar cómo la gente encuentra tu negocio, entiende qué ofreces y decide visitarte.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="catalogo-servicios" class="py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-10">Servicios para negocios costeros</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                    <article class="superficie rounded-2xl p-6 sm:p-8 flex flex-col justify-between gap-6">
+                        <div>
+                            <div class="w-11 h-11 rounded-xl border border-[var(--line)] bg-[var(--tint)] inline-flex items-center justify-center mb-4 text-[var(--accent)]" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>
+                                    <path d="M20 3v4"/>
+                                    <path d="M22 5h-4"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">Branding e identidad</h3>
+                            <p class="texto-secundario text-base leading-relaxed">Identidad visual y tono para que tu marca se reconozca en la calle y en pantalla.</p>
+                        </div>
+                        <div class="space-y-4 pt-4 border-t border-[var(--line)] text-sm sm:text-base">
+                            <p>
+                                <strong class="text-[var(--text)]">Alcance:</strong>
+                                Define colores, tipografía y voz
+                            </p>
+                            <p><strong class="text-[var(--text)]">Beneficios:</strong></p>
+                                <ul class="list-disc pl-5 space-y-1.5 texto-secundario">
+                                    <li> Coherencia visual entre la señalética del local, los menús impresos y los canales digitales.</li>
+                                    <li>Facilidad para que el equipo interno publique piezas sin improvisar colores ni fuentes.</li>
+                                </ul>
+                            <p class="rounded-xl bg-[var(--tint)] px-4 py-3 text-sm">
+                                <strong class="text-[var(--text)]">Caso de uso:</strong>
+                                Un restaurante o club de playa que abre sede frente al mar y necesita un sistema visual reconocible desde el primer día.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="superficie rounded-2xl p-6 sm:p-8 flex flex-col justify-between gap-6">
+                        <div>
+                            <div class="w-11 h-11 rounded-xl border border-[var(--line)] bg-[var(--tint)] inline-flex items-center justify-center mb-4 text-[var(--accent)]" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="20" height="14" x="2" y="3" rx="2"/>
+                                    <line x1="8" x2="16" y1="21" y2="21"/>
+                                    <line x1="12" x2="12" y1="17" y2="21"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">Experiencias web</h3>
+                            <p class="texto-secundario text-base leading-relaxed">Sitios para consultar una carta, conocer un hotel o elegir qué hacer el fin de semana.</p>
+                        </div>
+                        <div class="space-y-4 pt-4 border-t border-[var(--line)] text-sm sm:text-base">
+                            <p>
+                                <strong class="text-[var(--text)]">Alcance:</strong>
+                                Arquitectura de contenidos, diseño responsivo mobile-first, carta o catálogo navegable sin archivos pesados y optimización de lectura.
+                            </p>
+                            <p><strong class="text-[var(--text)]">Beneficios:</strong></p>
+                                <ul class="list-disc pl-5 space-y-1.5 texto-secundario">
+                                    <li>Consulta rápida desde el celular sin obligar al visitante a descargar documentos PDF externos.</li>
+                                    <li>Jerarquía clara de horarios, ubicación y propuesta gastronómica o de hospedaje en pocos segundos.</li>
+                                </ul>
+                            <p class="rounded-xl bg-[var(--tint)] px-4 py-3 text-sm">
+                                <strong class="text-[var(--text)]">Caso de uso:</strong>
+                                Un bistró costero que actualiza platos de temporada y quiere compartir un enlace directo desde sus redes.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="superficie rounded-2xl p-6 sm:p-8 flex flex-col justify-between gap-6">
+                        <div>
+                            <div class="w-11 h-11 rounded-xl border border-[var(--line)] bg-[var(--tint)] inline-flex items-center justify-center mb-4 text-[var(--accent)]" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M8 2v4"/>
+                                    <path d="M16 2v4"/>
+                                    <rect width="18" height="18" x="3" y="4" rx="2"/>
+                                    <path d="M3 10h18"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">Sistemas de reservas</h3>
+                            <p class="texto-secundario text-base leading-relaxed">Flujos para encontrar fechas, elegir cupos y pedir una mesa o una habitación.</p>
+                        </div>
+                        <div class="space-y-4 pt-4 border-t border-[var(--line)] text-sm sm:text-base">
+                            <p>
+                                <strong class="text-[var(--text)]">Alcance:</strong>
+                                Selector de fecha, franja horaria y número de personas, validación clara de campos y confirmación inmediata del estado de solicitud.
+                            </p>
+                            <p><strong class="text-[var(--text)]">Beneficios:</strong></p>
+                                <ul class="list-disc pl-5 space-y-1.5 texto-secundario">
+                                    <li>Menos fricción en pantallas táctiles al reducir pasos innecesarios antes de confirmar el cupo.</li>
+                                    <li>Disminución de consultas repetitivas por teléfono o mensajes directos sobre disponibilidad.</li>
+                                </ul>
+                            <p class="rounded-xl bg-[var(--tint)] px-4 py-3 text-sm">
+                                <strong class="text-[var(--text)]">Caso de uso:</strong>
+                                Un club de playa o hotel boutique que gestiona mesas de tarde y camas de sol por turnos.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="superficie rounded-2xl p-6 sm:p-8 flex flex-col justify-between gap-6">
+                        <div>
+                            <div class="w-11 h-11 rounded-xl border border-[var(--line)] bg-[var(--tint)] inline-flex items-center justify-center mb-4 text-[var(--accent)]" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m3 11 18-5v12L3 14v-3z"/>
+                                    <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">Campañas y crecimiento</h3>
+                            <p class="texto-secundario text-base leading-relaxed">Piezas de lanzamiento para presentar una temporada, un evento o una apertura.</p>
+                        </div>
+                        <div class="space-y-4 pt-4 border-t border-[var(--line)] text-sm sm:text-base">
+                            <p>
+                                <strong class="text-[var(--text)]">Alcance:</strong>
+                                Página de aterrizaje de campaña, cartelera de programación, piezas gráficas para difusión y recorrido directo hacia registro o entradas.
+                            </p>
+                            <p><strong class="text-[var(--text)]">Beneficios:</strong></p>
+                                <ul class="list-disc pl-5 space-y-1.5 texto-secundario">
+                                    <li>Concentra toda la información clave del evento (fechas, horarios y acceso) en una sola vista compartible.</li>
+                                    <li>Impulsa la conversión temprana con llamadas a la acción visibles desde el primer pantallazo</li>
+                                </ul>
+                            <p class="rounded-xl bg-[var(--tint)] px-4 py-3 text-sm">
+                                <strong class="text-[var(--text)]">Caso de uso:</strong>
+                                Un festival costero de fin de semana que anuncia artistas por fases y abre venta de entradas.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="proceso" class="fondo-alterno py-16 border-y border-[var(--line)]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-10">Cómo trabajamos</h2>
+                <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <li class="border-t-2 border-[var(--accent)] pt-4 flex flex-col gap-2">
+                        <span class="titulo-destacado text-2xl sm:text-3xl font-bold">01</span>
+                        <h3 class="text-xl font-bold">Descubrimiento</h3>
+                        <p class="texto-secundario text-base leading-relaxed">Revisamos cómo llega hoy la gente a tu negocio y qué le impide reservar o consultar.</p>
+                    </li>
+                    <li class="border-t-2 border-[var(--accent)] pt-4 flex flex-col gap-2">
+                        <span class="titulo-destacado text-2xl sm:text-3xl font-bold">02</span>
+                        <h3 class="text-xl font-bold">Dirección creativa</h3>
+                        <p class="texto-secundario text-base leading-relaxed">Definimos la identidad, el tono y los recorridos clave antes de escribir código.</p>
+                    </li>
+                    <li class="border-t-2 border-[var(--accent)] pt-4 flex flex-col gap-2">
+                        <span class="titulo-destacado text-2xl sm:text-3xl font-bold">03</span>
+                        <h3 class="text-xl font-bold">Desarrollo</h3>
+                        <p class="texto-secundario text-base leading-relaxed">Construimos piezas rápidas, accesibles y adaptadas a pantallas móviles reales.</p>
+                    </li>
+                    <li class="border-t-2 border-[var(--accent)] pt-4 flex flex-col gap-2">
+                        <span class="titulo-destacado text-2xl sm:text-3xl font-bold">04</span>
+                        <h3 class="text-xl font-bold">Lanzamiento</h3>
+                        <p class="texto-secundario text-base leading-relaxed">Publicamos el sitio, probamos cada enlace y dejamos todo listo para recibir visitas.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+        <section class="py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-6">Cuéntanos qué necesitas construir</h2>
+                <a href="contacto.html#formulario" class="btn-principal rounded-full px-8 py-3 font-semibold text-base gap-2">
+                    Abrir el formulario <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
     </main>
-    <footer>
+    <footer class="superficie border-x-0 border-b-0 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div class="space-y-2">
+                <a href="index.html" class="flex shrink-0 items-center min-h-[44px]" aria-label="ViceWave Studio - Ir al inicio">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 48" width="190" height="48" class="h-10 w-auto" aria-hidden="true">
+                        <rect x="2" y="4" width="40" height="40" rx="10" fill="#21172C" stroke="#45334D" stroke-width="1.5"/>
+                        <line x1="25" y1="14" x2="34" y2="14" stroke="#8AECE3" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M10 18 L16 32 L22 21 L28 32 L34 18" fill="none" stroke="#FFABD0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        <text x="52" y="25" font-family="'Barlow Condensed', system-ui, sans-serif" font-weight="800" font-size="21" letter-spacing="0.5" fill="currentColor">ViceWave</text>
+                        <text x="53" y="38" font-family="system-ui, sans-serif" font-weight="600" font-size="9.5" letter-spacing="2.8" fill="currentColor" opacity="0.75">STUDIO</text>
+                    </svg>
+                </a>
+                <p class="texto-secundario text-sm">
+                    ViceWave Studio — Estudio ficticio de diseño y desarrollo web para demostración.
+                </p>
+            </div>
 
+            <nav aria-label="Navegación del pie de página">
+                <ul class="flex flex-wrap gap-6 sm:gap-8 items-center text-base font-medium">
+                    <li><a href="./index.html" class="nav-link min-h-[44px] inline-flex items-center">Inicio</a></li>
+                    <li><a href="./servicios.html" aria-current="page"  class="nav-link min-h-[44px] inline-flex items-center">Servicios</a></li>
+                    <li><a href="./contacto.html" class="nav-link min-h-[44px] inline-flex items-center">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
     </footer>
     
 </body>
