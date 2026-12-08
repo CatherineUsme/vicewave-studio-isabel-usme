@@ -109,6 +109,15 @@ h1, h2, h3 {
   color: var(--muted);
 }
 
+input,
+select,
+textarea {
+  background-color: var(--bg);
+  border: 1px solid var(--control);
+  color: var(--text);
+  min-height: 44px;
+}
+
 /* Quitar la flecha nativa del menú desplegable <summary> en Safari/Chrome */
 summary::-webkit-details-marker {
   display: none;

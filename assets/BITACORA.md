@@ -56,3 +56,18 @@ Aquí voy anotando paso a paso lo que fui construyendo, los problemas que me enc
   - Commit `feat(services): maqueta portada, catalogo de servicios y proceso en servicios.html` en `feature/services`.
   - Pull Request #3 (`feature/services` -> `develop`).
   - Pruebas responsivas en 320 px, 768 px y 1440 px en tema claro y oscuro, verificando que los íconos decorativos queden ocultos a lectores de pantalla y que el enlace final navegue directo al formulario de contacto.
+
+---
+## [02:35 – 03:15] Etapa 5: Maquetación y validación nativa de Contacto (`contacto.html`)
+- **Qué hice:**
+  1. Actualicé el `<title>`, la meta descripción y moví el atributo `aria-current="page"` únicamente a los enlaces de **Contacto** (menú de escritorio, menú móvil y pie de página).
+  2. Armé la portada de contacto con el degradado radial de marca y el titular dividido en dos líneas (*«Hablemos de tu proyecto»*).
+  3. Construí la sección principal (`#formulario`) en dos columnas: a la izquierda los datos de contacto ficticios (correo, teléfono, ubicación y horario) estructurados con lista de definición (`<dl>`) y líneas divisorias, y a la derecha la tarjeta del formulario con los cinco campos obligatorios (`nombre`, `correo`, `negocio`, `servicio` y `mensaje`) usando validación nativa HTML5 (`required`, `minlength`, `type="email"` y `aria-describedby` para los textos de ayuda), sin JavaScript propio.
+  4. Cerré la página con la franja de **Preguntas frecuentes** sobre el fondo alterno (`--tint`) presentando los tres bloques informativos en cuadrícula adaptable.
+- **Qué problemas me encontré y cómo los resolví:**
+  - *Color de relleno oscuro en los campos del formulario:* Al aplicar `background-color: var(--control)` a `input`, `select` y `textarea`, los campos quedaban pintados con el tono malva oscuro destinado a los bordes. Revisé la tabla de variables del diseño, mantuve `--control` exclusivamente para `border-color` y asigné `background-color: var(--bg)` al fondo de los campos para conservar el contraste limpio tanto en tema claro como en oscuro.
+  - *Ajustes de estructura y validación en los selectores:* Al revisar el HTML detecté que faltaba separar cada pareja `<label>` + `<input>`/`<select>` en su propio contenedor `<div>` dentro del Grid de dos columnas y que las opciones válidas de los `<select>` tenían `value=""` vacío (lo que bloqueaba la validación de `required`). Envolví cada campo en su contenedor y asigné valores reales a cada `<option>`.
+- **Evidencia:**
+  - Commit `feat(contact): maqueta portada, formulario con validacion nativa y preguntas frecuentes en contacto.html` en `feature/contact`.
+  - Pull Request #4 (`feature/contact` -> `develop`) y Pull Request final (`develop` -> `main`).
+  - Pruebas de validación nativa pulsando *Comprobar formulario* con campos vacíos, formatos de correo incorrectos y envío válido en modo claro y oscuro a 320 px, 768 px y 1440 px.
