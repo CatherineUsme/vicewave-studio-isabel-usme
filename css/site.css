@@ -1,0 +1,160 @@
+:root {
+    --bg: #FBF3EC;
+    --surface: #FFFAF6 ;
+    --tint:#F2E6E9;
+    --text: #27192C;
+    --muted:#604D61;
+    --line:#DECBD4;
+    --control: #9B7C94;
+    --accent:#922055;
+    --mint:#165E59;
+    --action-bg:#922055;
+    --action-text:#FFF9F5;
+    --focus:#6D1769;
+    --invalid:#A32044;
+
+    --title: "Barlow Condensed", sans-serif;
+    --subtitle: "Georgia", serif;
+    
+
+
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #150F20;
+        --surface: #21172C ;
+        --tint:#1C1427;
+        --text: #FFF2EA;
+        --muted:#D5C4D5;
+        --line:#45334D;
+        --control: #917C97;
+        --accent:#FFABD0;
+        --mint:#8AECE3;
+        --action-bg:#FFABD0;
+        --action-text:#311629;
+        --focus:#8AECE3;
+        --invalid:#FF9BA7;
+    }
+}
+
+/* 1. Estilos base del documento (reemplaza tener que poner clases de color en <body>) */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+}
+
+/* 2. Tipografía de títulos y fragmento destacado */
+h1, h2, h3 {
+  font-family: var(--title);
+}
+
+.titulo-destacado {
+  font-family: var(--subtitle);
+  font-style: italic;
+  color: var(--accent);
+}
+
+/* 3. Clases de componentes que describen su función */
+.superficie {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.portada-hero {
+  background:
+    radial-gradient(circle at 85% 20%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 55%),
+    linear-gradient(180deg, var(--tint) 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--line);
+}
+.fondo-alterno {
+  background-color: var(--tint);
+}
+
+.btn-principal {
+  background-color: var(--action-bg);
+  color: var(--action-text);
+}
+
+.btn-secundario {
+  border: 1px solid var(--control);
+  color: var(--text);
+}
+
+.btn-principal,
+.btn-secundario {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-link:hover,
+.nav-link[aria-current="page"] {
+  color: var(--accent);
+}
+
+.nav-link[aria-current="page"] {
+  
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+.texto-secundario {
+  color: var(--muted);
+}
+
+input,
+select,
+textarea {
+  background-color: var(--bg);
+  border: 1px solid var(--control);
+  color: var(--text);
+  min-height: 44px;
+}
+
+/* Quitar la flecha nativa del menú desplegable <summary> en Safari/Chrome */
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* 4. Estados obligatorios de accesibilidad (foco e inválido) */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.btn-principal:hover {
+  opacity: 0.9;
+}
+
+.btn-secundario:hover {
+  background-color: var(--tint);
+  border-color: var(--accent);
+}
+
+.btn-principal:active,
+.btn-secundario:active {
+  transform: scale(0.98);
+  opacity: 0.8;
+}
+
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+  border-color: var(--invalid);
+}
+
+/* Transición suave para todos los controles interactivos */
+.btn-principal,
+.btn-secundario,
+a,
+button,
+summary {
+  transition: opacity 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
