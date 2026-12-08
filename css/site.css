@@ -64,10 +64,11 @@ h1, h2, h3 {
 }
 
 .portada-hero {
-  background: linear-gradient(135deg, var(--bg) 0%, var(--tint) 70%, var(--bg) 100%);
+  background:
+    radial-gradient(circle at 85% 20%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 55%),
+    linear-gradient(180deg, var(--tint) 0%, var(--bg) 100%);
   border-bottom: 1px solid var(--line);
 }
-
 .fondo-alterno {
   background-color: var(--tint);
 }

@@ -40,3 +40,19 @@ Aquí voy anotando paso a paso lo que fui construyendo, los problemas que me enc
   - Commit `feat(home): maqueta portada hero responsiva, secciones servicios, metricas, proyectos y testimonios` en `feature/home`.
   - Pull Request #2 (`feature/home` -> `develop`).
   - Pruebas visuales en 320 px, 375 px, 768 px y 1440 px en modo claro y oscuro, comprobando el orden de lectura de la portada en celular y el funcionamiento del ancla `#proyectos`.
+
+
+---
+  ## [01:55 – 02:35] Etapa 4: Maquetación completa de la página de Servicios (`servicios.html`)
+- **Qué hice:**
+  1. Actualicé el `<title>`, la descripción y pasé el atributo `aria-current="page"` únicamente a los enlaces de **Servicios** (escritorio, móvil y pie de página).
+  2. Armé la portada con el degradado radial de marca y el título partido en dos líneas usando `block` en el fragmento destacado (*«De la identidad a la reserva»*).
+  3. Construí el catálogo de los cuatro servicios (*Branding e identidad*, *Experiencias web*, *Sistemas de reservas* y *Campañas y crecimiento*) en una cuadrícula de 1 columna en móvil y 2 en escritorio, ampliando cada tarjeta con su alcance, dos beneficios en lista, un caso de uso e íconos SVG decorativos marcados con `aria-hidden="true"`.
+  4. Agregué la sección **Cómo trabajamos** sobre el fondo alterno (`--tint`) usando una lista ordenada (`<ol>`) con los 4 pasos cronológicos (`01` al `04`), línea superior de acento, números en `Georgia` cursiva y la sección final con el botón píldora *Abrir el formulario* apuntando a `contacto.html#formulario`.
+- **Qué problemas me encontré y cómo los resolví:**
+  - *Bloqueo en el editor Vim durante la fusión de ramas:* Al traer los cambios de `develop` a `feature/services`, Git abrió Vim esperando un mensaje de confirmación y, al estar en modo inserción, `:wq` se escribía dentro del texto en lugar de cerrar el editor. Lo resolví saliendo del editor, ejecutando `git merge --abort` para limpiar la fusión pendiente y repitiendo el comando con `-m` para pasar el mensaje directamente sin abrir Vim.
+  - *Degradado de portada poco visible y errores de semántica al revisar el HTML:* Ajusté `.portada-hero` en `css/site.css` combinando un `radial-gradient` con `color-mix()` para lograr el brillo superior derecho en ambos temas. Además, al revisar el código corregí un doble `<h1>` en el subtítulo de catálogo (pasándolo a `<h2>`) y saqué las listas `<ul>` de beneficios que habían quedado metidas dentro de etiquetas `<p>`.
+- **Evidencia:**
+  - Commit `feat(services): maqueta portada, catalogo de servicios y proceso en servicios.html` en `feature/services`.
+  - Pull Request #3 (`feature/services` -> `develop`).
+  - Pruebas responsivas en 320 px, 768 px y 1440 px en tema claro y oscuro, verificando que los íconos decorativos queden ocultos a lectores de pantalla y que el enlace final navegue directo al formulario de contacto.
